@@ -4,8 +4,18 @@
 
 *A small desktop tool: barcode PNG generator and white-background remover.*
 
+## ⬇️ التحميل · Download
+**[تحميل البرنامج لويندوز (v1.0.0)](https://github.com/appworks100-ctrl/barcode-generator-transparent-png-maker/releases/latest)** — ملف EXE جاهز، لا يحتاج إلى Python.
+
+الملف غير موقَّع رقمياً، لذلك قد تظهر رسالة SmartScreen: اضغط **More info** ثم **Run anyway**. بصمة SHA-256 مذكورة في صفحة الإصدار.
+
+| مولّد الباركود | محوّل الشفافية |
+|---|---|
+| ![تبويب مولّد الباركود](screenshots/barcode-generator.png) | ![تبويب محوّل الشفافية](screenshots/transparency-converter.png) |
+
 ## مولّد الباركود
-- الأنواع: Code128 (و A و B) و Code39 و EAN-13 و UPC.
+- الأنواع: Code128 و Code39 و EAN-13 و UPC.
+- ملاحظة: الخياران `code128a` و `code128b` في القائمة لا يعملان حالياً ويظهران رسالة خطأ؛ استخدم `code128`.
 - التحكم في سمك الخطوط والارتفاع والهامش، مع معاينة قبل الحفظ بصيغة PNG.
 
 ## محوّل الخلفية البيضاء إلى شفافة
