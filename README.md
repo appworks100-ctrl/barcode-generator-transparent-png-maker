@@ -17,3 +17,6 @@ pip install python-barcode pillow
 python AppV1.py
 ```
 عند المعاينة ينشئ البرنامج ملف `temp_preview.png` في المجلد الحالي.
+
+## الرخصة · License
+[MIT](LICENSE) © 2026 appworks100-ctrl
